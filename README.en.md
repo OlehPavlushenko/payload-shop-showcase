@@ -6,9 +6,14 @@ An online store with its own checkout, an admin built around a manager's day, an
 people buy in Ukraine: Nova Poshta branches picked from a list, cash on delivery, WayForPay cards, Checkbox fiscal
 receipts and Telegram alerts. It is one app on an ordinary VPS, with no monthly platform fee.
 
-**Try it:** [the demo store, bioharmony.com.ua](https://bioharmony.com.ua) (in Ukrainian). Orders are test orders and card
-payments run in test mode.
-**The admin:** I show it on request, write to me on [LinkedIn](https://www.linkedin.com/in/oleh-pavlushenko-415a5115b/).
+**Try it:** [demo.bioharmony.com.ua](https://demo.bioharmony.com.ua) (in Ukrainian). One button, no password or sign-up: the
+admin with half a year of made-up orders, and the store with every promotion on. You can look at everything; changes are
+not saved.
+
+**Go through the checkout to the end:** [bioharmony.com.ua](https://bioharmony.com.ua). For now its orders are test orders and
+card payments run in test mode.
+
+Questions are welcome on [LinkedIn](https://www.linkedin.com/in/oleh-pavlushenko-415a5115b/).
 
 > The source code is private. It is available on request for a review.
 
