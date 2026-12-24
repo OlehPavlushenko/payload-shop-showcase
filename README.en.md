@@ -19,6 +19,23 @@ Questions are welcome on [LinkedIn](https://www.linkedin.com/in/oleh-pavlushenko
 
 ![The store's home page](images/store.png)
 
+## 99–100 out of 100 in Google PageSpeed
+
+Not an empty page but a working store with photos, filters, a chat and a cart, on a single-core VPS.
+
+| Page | Phone | Desktop | Main content on a phone | On a desktop |
+|---|---|---|---|---|
+| Home | **99** | **99** | 1.9 s | 0.4 s |
+| Catalogue | **100** | **100** | 1.7 s | 0.4 s |
+| Product | **99** | **99** | 1.7 s | 0.4 s |
+
+Nothing jumps while a page loads (CLS 0 on all three). Accessibility is 95–100, Best Practices 100.
+
+![Google PageSpeed: the home page on a phone and a desktop](images/pagespeed.png)
+
+Measured on 24 December 2026, [check it yourself](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fbioharmony.com.ua%2F). SEO shows 69 for one reason: until the
+launch the store is closed to search engines on purpose.
+
 ## Why Payload
 
 I work with Shopify every day, and [the first version of this store](https://github.com/OlehPavlushenko/bioharmony-showcase/blob/main/README.en.md)
