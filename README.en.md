@@ -37,7 +37,7 @@ For a store with a few hundred products, where one person runs the catalogue, th
   transfer. The form is saved while it is being filled in.
 - **Catalogue and search** with filters, quick view, comparison, wishlist and a short quiz that suggests products.
 - **Courses, subscriptions and sets.** A 30, 60 or 90-day supply, regular deliveries the buyer confirms, a set of your own.
-- **An account** with orders, bonuses, subscriptions and one-tap reorder.
+- **An account** with Google or password sign-in, orders, bonuses, subscriptions and one-tap reorder.
 - **A chat** with an AI assistant that knows the catalogue and the store's rules and calls a person when needed.
 
 ![Product page](images/product.png)
@@ -90,9 +90,12 @@ The admin opens with what needs doing: whom to call, which card payments failed,
 - **The server counts the money.** Prices, discounts, stock and the allowed order state changes are checked there.
 - **Large catalogues.** On a copy with 10,000 products the catalogue first opened in 2 s; after I reworked the queries it
   takes 0.27 s (measured on a laptop).
-- **Tests:** almost 300 automated tests of the rules and calculations, plus the main scenarios in a browser on a phone and
-  a desktop.
+- **Security.** Permissions are checked on the server, not only in the interface. Staff can turn on a second sign-in step
+  with a code from an app. The site runs with limited rights on its server: it can't change its own code or keys.
+- **Tests:** over 350 automated tests of the rules and calculations, plus over 70 runs of the main scenarios in a browser
+  on a phone and a desktop.
 - **One-command updates:** a backup, a build beside the running version, migrations, the swap.
+- **Backups** of the database and photos leave the server every night, encrypted. Restoring from them has been tested.
 - **Built with AI:** made solo with [Claude Code](https://claude.com/claude-code) as a programming partner. The first
   commit was on 1 December 2026.
 
